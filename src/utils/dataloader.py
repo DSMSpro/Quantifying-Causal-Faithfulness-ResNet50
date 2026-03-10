@@ -2,7 +2,7 @@ import torch
 import torchvision
 import torchvision.transforms as transforms
 from torch.utils.data import DataLoader
-import config
+import src.config as config
 
 
 def get_dataloaders():
